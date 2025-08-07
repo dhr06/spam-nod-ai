@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scan Content - Spam & Threat Detection</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <img src="Logo1.png" style="width: 150px; height: auto;">
+            <nav>
+                <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="dashboard.html">Dashboard</a></li>
+                        <li><a href="scan.html">Scan</a></li>
+                        <li><a href="chat.html">Chat</a></li>
+                        <li><a href="login.html">Logout</a></li>
+                    </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="scan-section">
+        <div class="container">
+            <h2>Scan for Threats</h2>
+            <div class="scan-tabs">
+                <a href="">Email</a><br>
+                <a href="">Message</a><br>
+                <a href="">URL</a>
+            </div>
+            <div class="scan-form-container">
+                <form action="" method="post" class="scan-form">
+                    <input type="hidden" name="scan_type" value="">
+                    <div class="form-group">
+                        <label for="content">
+                                Paste Email Content:
+                                Paste Message Content:
+                                Enter URL:
+                                Paste Content to Scan:
+                        </label>
+                        <textarea id="content" name="content" rows="10" required ></textarea>
+                    </div>
+                    <button type="submit" class="btn primary">Scan Now</button>
+                </form>
+            </div>
+            <div class="scan-info">
+                <h3>Tips for Scanning</h3>
+                <ul>
+                        <li>Include the email headers for more accurate detection</li>
+                        <li>Paste the entire email content including subject and body</li>
+                        <li>Don't click on suspicious links in the email</li>
+                        <li>Include the full message text</li>
+                        <li>Add the sender's phone number if available</li>
+                        <li>Don't respond to suspicious messages</li>
+                        <li>Enter the complete URL including http:// or https://</li>
+                        <li>Don't visit suspicious URLs directly</li>
+                        <li>Be cautious of shortened URLs</li>
+                        <li>Include as much context as possible</li>
+                        <li>Don't interact with suspicious content</li>
+                        <li>Save a copy of the content for your records</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Spam & Threat Detection. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
